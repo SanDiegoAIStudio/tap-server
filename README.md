@@ -138,7 +138,7 @@ This is the kernel of a private server its author has run on his own machine sin
 
 ## License
 
-MIT. See `LICENSE`.
+Apache 2.0. See `LICENSE`.
 
 ## Built at San Diego AI Studio
 
